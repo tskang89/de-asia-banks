@@ -650,14 +650,14 @@ function renderChanges() {
 function renderAbout() {
   const defs = ['nii_avg_ta', 'nfi_share', 'cir', 'credit_cost', 'roa', 'roe', 'eq_ta', 'fund_cust', 'fund_intra', 'Eq', 'Liab', 'employees'];
   const body = EN() ? `
-    <p><strong>Source.</strong> 69 annual financial statements (Jahresabschluss: HGB single-entity accounts, notes and management reports) filed by each institution in the German company register, Unternehmensregister.
+    <p><strong>Source.</strong> 73 annual financial statements (Jahresabschluss: HGB single-entity accounts, notes and management reports) filed by each institution in the German company register, Unternehmensregister.
     They are all filings available for fiscal years 2021–2025. Amounts were extracted from the original balance sheets and income statements and checked: assets = liabilities and equity, sum of P&amp;L items = profit before tax, profit before tax − taxes = net income.</p>
     <p><strong>Restatements.</strong> When a year appears in two filings (current-year column and next year's prior-year column), the later filing's figure is used. Employee numbers come from the current-year filing first.</p>
     <p><strong>Years.</strong> The six Japanese institutions (SMBC, Mizuho, Toyota, Honda, Nomura, Daiwa) have March year-ends and are labelled by the starting year (FY2025 = Apr 2025–Mar 2026).</p>
     <p><strong>Business types.</strong> Banks = subsidiary banks (Hana, Shinhan, Woori, SMBC) + third-country branches (§53 KWG: five Chinese banks and Mizuho). Auto finance = Hyundai Capital Bank Europe, Toyota, Honda. Securities = Nomura, Daiwa.</p>
     <p><strong>Net operating income.</strong> Because lease income and expenses are presented differently across formats, it is derived backwards: profit before tax − admin. expenses − credit and valuation results − §340g allocation − loss absorption.</p>
     <p><strong>Limitations.</strong> Branch equity and funding costs are internal figures set by the head office. SMBC Bank EU AG includes branches in several EU countries. Under HGB, §340f hidden reserves may be netted against loan-loss items, so reported credit costs can differ from actual losses.</p>` : `
-    <p><strong>출처.</strong> 독일 상업등기부 Unternehmensregister에 공시된 각 기관의 Jahresabschluss(HGB 개별재무제표, 주석, 경영보고서) 69건.
+    <p><strong>출처.</strong> 독일 상업등기부 Unternehmensregister에 공시된 각 기관의 Jahresabschluss(HGB 개별재무제표, 주석, 경영보고서) 73건.
     2021~2025회계연도 가운데 공시된 것 전부다. 금액은 원문 대차대조표·손익계산서에서 추출해 자산=부채·자본, 손익 합계=세전이익, 세전이익−세금=순이익을 검산했다.</p>
     <p><strong>재작성.</strong> 같은 연도가 두 재무제표(당해 열과 다음 해 전년 열)에 나오면 최신 재무제표 값을 쓴다. 직원 수는 당해 재무제표 값을 먼저 쓴다.</p>
     <p><strong>연도.</strong> 일본계 6곳(SMBC, 미즈호, 도요타, 혼다, 노무라, 다이와)은 3월 결산이고 시작 연도로 표기한다(FY2025 = 2025.4~2026.3).</p>
@@ -711,7 +711,7 @@ document.getElementById('theme').addEventListener('click', () => {
 });
 
 applyChrome();
-fetch('data.json?v=9').then(r => r.json()).then(d => {
+fetch('data.json?v=10').then(r => r.json()).then(d => {
   DATA = d;
   applyChrome();
   window.addEventListener('hashchange', route);
