@@ -711,7 +711,7 @@ document.getElementById('theme').addEventListener('click', () => {
 });
 
 applyChrome();
-fetch('data.json?v=7').then(r => r.json()).then(d => {
+fetch('data.json?v=8').then(r => r.json()).then(d => {
   DATA = d;
   applyChrome();
   window.addEventListener('hashchange', route);
